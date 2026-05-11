@@ -1,0 +1,32 @@
+
+
+# Spotify analysis
+
+spotify-analysis/docs/
+spotify-analysis/peer-reviews/
+spotify-analysis/submissions/
+spotify-analysis/feedback/
+
+# Coursera course analysis
+peer-reviews/
+
+
+# General
+gemini.md
+claude.md
+
+# Virtual envs
+.venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
